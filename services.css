@@ -1,0 +1,1065 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/* ===== GLOBAL BLACK THEME ===== */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #0f0f0f;   /* Deep Luxury Black */
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.page-wrapper {
+    background: #0f0f0f;
+}
+
+
+/* ================= HEADER ================= */
+.header {
+    width: 100%;
+    padding: 20px 80px;
+    background: linear-gradient(90deg, #0f0f0f, #1a1a1a, #0f0f0f);
+    position: relative;
+    z-index: 1000;
+    border-top: 3px solid #d4af37; /* Golden top line */
+}
+
+/* Subtle golden glow */
+.header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo-main {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #d4af37;
+}
+
+.logo-sub {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #aaa;
+}
+
+/* NAVIGATION */
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #e6e6e6;
+    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* Elegant golden hover underline */
+.nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #d4af37;
+    transition: 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #d4af37;
+}
+
+.nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Active Page */
+.nav ul li a.active {
+    color: #d4af37;
+}
+
+.nav ul li a.active::after {
+    width: 100%;
+}
+
+/* PHONE BUTTON */
+.phone-btn a {
+    padding: 12px 35px;
+    background: linear-gradient(135deg, #b8902c, #d4af37, #f5d76e);
+    color: #000;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.phone-btn a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(212,175,55,0.5);
+}
+
+/* MENU TOGGLE */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    color: #d4af37;
+    cursor: pointer;
+}
+
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #0b0b0b;
+    padding: 30px 25px;
+    transition: 0.4s ease;
+
+    display: flex;
+    flex-direction: column;   /* IMPORTANT */
+}
+
+/* Push navigation area to take remaining space */
+.mobile-nav {
+    list-style: none;
+    padding: 0;
+    margin: 40px 0;
+    flex: 1;   /* 👈 THIS is the real fix */
+}
+
+/* Push button to bottom */
+.mobile-call {
+    display: block;
+    text-align: center;
+    padding: 14px 25px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #b8902c, #d4af37, #f5d76e);
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* ===================services hero ============== */
+/* ================= PREMIUM SERVICES HERO ================= */
+
+.services-hero {
+    position: relative;
+    height: 95vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+        url("images/service-hero.jpg") center/cover no-repeat;
+}
+
+/* Subtle gold glow overlay */
+.services-hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+.services-hero-content {
+    position: relative;
+    max-width: 750px;
+    padding: 0 20px;
+}
+
+/* Tag */
+.services-hero .tag {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+/* Heading */
+.services-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    margin: 25px 0;
+    line-height: 1.2;
+}
+
+/* Small description */
+.services-hero p {
+    font-size: 18px;
+    color: #cfcfcf;
+    letter-spacing: 2px;
+}
+
+/* Gold divider */
+.gold-line {
+    width: 90px;
+    height: 3px;
+    background: linear-gradient(90deg,#8c6b1f,#d4af37,#f5d76e);
+    margin: 25px auto;
+}
+
+/* =============== SERVICES photography SECTION ================== */
+/* ================= SERVICES GRID ================= */
+
+.services-grid {
+    padding: 100px 80px;
+    background: #0f0f0f;
+}
+
+.services-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.services-header span {
+    color: #d4af37;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.services-header h2 {
+    color: #fff;
+    font-size: 42px;
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.services-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+/* ================= SERVICE CARD ================= */
+
+.service-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    background: #1a1a1a;
+    border: 1px solid rgba(212,175,55,0.2);
+    transition: 0.5s ease;
+}
+
+.service-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+
+.service-content {
+    padding: 30px;
+}
+
+.service-content h3 {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-content p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+
+.service-card:hover img {
+    transform: scale(1.08);
+}
+/* ================= PREMIUM SERVICES ================= */
+
+.premium-services {
+    padding: 80px 80px;
+    background: #0f0f0f;   /* solid black */
+}
+
+.services-header {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+/* OUR SERVICES (top small text) */
+.services-subtitle {
+    display: block;
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 20px;   /* space between subtitle & title */
+}
+
+/* Main Title */
+.services-title {
+    font-size: 55px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    display: inline-block;
+}
+
+/* Gold underline below title */
+.services-title::after {
+    content: "";
+    width: 80px;
+    height: 2px;
+    background: #d4af37;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Gold underline */
+.services-header h1::after {
+    content: "";
+    width: 80px;
+    height: 2px;
+    background: #d4af37;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.service-row {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+/* Reverse Layout */
+.service-row.reverse .service-image {
+    order: 2;
+}
+
+.service-row.reverse .service-info {
+    order: 1;
+}
+
+/* Image Styling */
+.service-image {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(0,0,0,0.6);
+}
+
+.service-image img {
+    width: 100%;
+    height: auto;   /* 👈 remove fixed height */
+    display: block;
+}
+
+/* Overlay */
+.service-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent, rgba(0,0,0,0.6));
+    opacity: 0;
+    transition: 0.6s ease;
+}
+
+.service-image:hover img {
+    transform: scale(1.05);
+}
+
+.service-image:hover::after {
+    opacity: 1;
+}
+
+/* Content */
+.service-info span {
+    font-size: 70px;
+    font-weight: 700;
+    color: rgba(212,175,55,0.15);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.service-info h2 {
+    font-size: 42px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Gold Underline Animation */
+.service-info h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0%;
+    height: 2px;
+    background: #d4af37;
+    transition: 0.6s ease;
+}
+
+.service-row:hover .service-info h2::after {
+    width: 100%;
+}
+
+.service-info p {
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.service-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.service-info ul li {
+    color: #ccc;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.service-info ul li::before {
+    content: "•";
+    color: #d4af37;
+    position: absolute;
+    left: 0;
+}
+
+/* Gold Divider */
+.gold-divider {
+    width: 60%;
+    height: 2px;
+    margin: 40px auto;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    opacity: 0.6;
+}
+
+/* Scroll Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: 1.2s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ================= CAR RENTAL PREMIUM SERVICES ================= */
+
+.car-services-section{
+    padding:160px 0;
+    background:linear-gradient(to bottom,#0b0b0b,#111);
+    color:#fff;
+}
+
+/* HEADER */
+
+.car-section-header{
+    text-align:center;
+    margin-bottom:120px;
+}
+
+.car-section-tag{
+    display:inline-block;
+    font-size:12px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:#d4af37;
+    margin-bottom:20px;
+    position:relative;
+}
+
+.car-section-tag::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    top:-12px;
+    width:40px;
+    height:2px;
+    background:#d4af37;
+    opacity:0.6;
+}
+
+.car-section-header h2{
+    font-family:'Playfair Display', serif;
+    font-size:52px;
+    font-weight:600;
+    letter-spacing:1px;
+    margin:10px 0 25px;
+}
+
+/* GOLD LINE */
+
+.car-gold-line{
+    width:80px;
+    height:3px;
+    background:linear-gradient(90deg,#d4af37,#f3e2a9);
+    margin:20px auto;
+    box-shadow:0 0 15px rgba(212,175,55,0.5);
+}
+
+/* SERVICE ROW */
+
+.car-service-row{
+    width:85%;
+    margin:120px auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:90px;
+}
+
+.car-service-row.reverse{
+    flex-direction:row-reverse;
+}
+
+/* IMAGE */
+
+.car-service-image{
+    flex:1;
+    overflow:hidden;
+    border-radius:28px;
+    position:relative;
+}
+
+.car-service-image img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:28px;
+    transition:0.7s ease;
+    box-shadow:0 40px 100px rgba(0,0,0,0.7);
+}
+
+.car-service-image:hover img{
+    transform:scale(1.06);
+}
+
+.car-service-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle, rgba(212,175,55,0.15), transparent 70%);
+    opacity:0;
+    transition:0.6s ease;
+}
+
+.car-service-image:hover::after{
+    opacity:1;
+}
+
+/* CONTENT */
+
+.car-service-content{
+    flex:1;
+}
+
+.car-service-content h3{
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:20px;
+    position:relative;
+}
+
+.car-service-content h3::after{
+    content:"";
+    display:block;
+    width:70px;
+    height:3px;
+    background:linear-gradient(90deg,#d4af37,#f3e2a9);
+    margin-top:15px;
+    box-shadow:0 0 12px rgba(212,175,55,0.4);
+}
+
+.car-service-content p{
+    color:#cfcfcf;
+    font-size:17px;
+    line-height:1.9;
+    margin:30px 0;
+}
+
+.car-service-content ul{
+    list-style:none;
+    padding:0;
+}
+
+.car-service-content ul li{
+    margin-bottom:14px;
+    font-size:15px;
+    color:#d4af37;
+}
+
+
+/* ================= WHY CHOOSE PREMIUM photography ================= */
+
+.why-choose-premium {
+    position: relative;
+    padding: 80px 80px;
+    background: radial-gradient(circle at center, #111 0%, #0a0a0a 70%);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Header */
+.choose-header span {
+    color: #d4af37;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.choose-header h2 {
+    color: #fff;
+    font-size: 52px;
+    margin: 20px 0;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Gold underline */
+.gold-line {
+    width: 80px;
+    height: 2px;
+    background: #d4af37;
+    margin: 20px auto 0;
+}
+
+/* Grid */
+.choose-grid-premium {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Card */
+.choose-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(212,175,55,0.15);
+    padding: 60px 40px;
+    border-radius: 30px;
+    transition: 0.5s ease;
+    backdrop-filter: blur(15px);
+}
+
+/* Icon */
+.choose-card i {
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+/* Title */
+.choose-card h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* Text */
+.choose-card p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Hover Effect */
+.choose-card:hover {
+    transform: translateY(-15px);
+    border-color: #d4af37;
+    box-shadow: 0 30px 60px rgba(212,175,55,0.15);
+}
+/* ================= CPC DRIVE WHY SECTION ================= */
+
+.drive-why-section{
+    padding:120px 0;
+    background:#111;
+}
+
+/* HEADER */
+
+.drive-why-header{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.drive-why-tag{
+    color:#d4af37;
+    letter-spacing:3px;
+    font-size:14px;
+}
+
+.drive-why-header h2{
+    font-size:48px;
+    margin:20px 0;
+    font-family:'Playfair Display', serif;
+    color:#fff;
+}
+
+.drive-gold-line{
+    width:80px;
+    height:3px;
+    margin:20px auto;
+    background:linear-gradient(90deg,#d4af37,#f3e2a9);
+}
+
+/* GRID */
+
+.drive-why-grid{
+    width:85%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:40px;
+}
+
+/* CARD */
+
+.drive-why-card{
+    background:#1a1a1a;
+    padding:45px 35px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid rgba(212,175,55,0.15);
+    box-shadow:0 15px 40px rgba(0,0,0,0.7);
+    transition:0.4s ease;
+}
+
+.drive-why-card:hover{
+    transform:translateY(-10px);
+    border-color:#d4af37;
+    box-shadow:0 25px 60px rgba(212,175,55,0.2);
+}
+
+/* ICON */
+
+.drive-icon{
+    width:80px;
+    height:80px;
+    margin:0 auto 25px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#d4af37,#f3e2a9);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 25px rgba(212,175,55,0.4);
+}
+
+.drive-icon i{
+    font-size:30px;
+    color:#000;
+}
+
+/* TEXT */
+
+.drive-why-card h3{
+    font-size:22px;
+    margin-bottom:15px;
+    color:#fff;
+}
+
+.drive-why-card p{
+    font-size:15px;
+    color:#cfcfcf;
+    line-height:1.7;
+}
+
+/* =============== CTA SECTION ================== */
+.cta-section {
+    position: relative;
+    padding: 40px 20px;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.95)),
+        url("images/cta.jpg") center/cover no-repeat;
+    color: #ffffff;
+}
+
+.cta-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.cta-content {
+    position: relative;
+    max-width: 850px;
+    margin: auto;
+}
+
+.cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    margin: 25px 0;
+    line-height: 1.3;
+}
+
+.cta-section p {
+    font-size: 18px;
+    color: #d0d0d0;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* Buttons */
+.cta-buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.4s ease;
+    font-size: 15px;
+}
+
+/* Primary Gold Button */
+.cta-btn.primary {
+    background: linear-gradient(135deg,#b8902c,#d4af37,#f5d76e);
+    color: #000;
+}
+
+.cta-btn.primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(212,175,55,0.4);
+}
+
+/* Secondary Outline Button */
+.cta-btn.secondary {
+    border: 1px solid #d4af37;
+    color: #d4af37;
+}
+
+.cta-btn.secondary:hover {
+    background: #d4af37;
+    color: #000;
+    transform: translateY(-4px);
+}
+
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #0b0b0b;
+    color: #d0d0d0;
+    padding: 80px 8% 30px;
+    font-size: 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+     align-items: flex-start;  
+}
+
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.footer-col p {
+    line-height: 1.7;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #d0d0d0;
+    transition: 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #d4af37;
+}
+
+/* Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.footer-bottom p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #d0d0d0;
+    display: inline-flex;
+      align-items: flex-start;  
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.footer-col a i {
+    color: #d4af37;
+    font-size: 16px;
+    transition: 0.3s ease;
+     margin-top: 4px;  /* Small adjustment */
+}
+
+.footer-col a:hover {
+    color: #d4af37;
+}
+
+.footer-col a:hover i {
+    transform: scale(1.1);
+}
+/* === Center Footer Text === */
+
+.footer-col {
+    text-align: center;
+}
+
+.footer-col p {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-col a {
+    justify-content: center;
+}
+
+/* ===== REMOVE BIG GAPS BETWEEN ALL SECTIONS ===== */
+/* ================= GLOBAL SECTION GAP FIX ================= */
+
+/* Reduce spacing for ALL sections */
+
+section{
+    padding-top:40px !important;
+    padding-bottom:40px !important;
+}
+
+/* Hero smaller */
+
+.services-hero{
+    height:80vh !important;
+}
+
+/* Reduce header spacing */
+
+.section-header,
+.car-section-header,
+.drive-why-header,
+.choose-header{
+    margin-bottom:40px !important;
+}
+
+/* Photography services */
+
+.services-grid{
+    padding:40px 40px !important;
+}
+
+/* Premium services */
+
+.premium-services{
+    padding:40px 40px !important;
+}
+
+/* Car services */
+
+.car-services-section{
+    padding:60px 0 !important;
+}
+
+.car-service-row{
+    margin:40px auto !important;
+}
+
+/* Photography why choose */
+
+.why-choose-premium{
+    padding:40px 40px !important;
+}
+
+/* Drive why choose */
+
+.drive-why-section{
+    padding:50px 0 !important;
+}
+
+/* CTA */
+
+.cta-section{
+    padding:40px 20px !important;
+}
+
+/* Footer */
+
+.footer{
+    padding:40px 8% 20px !important;
+}

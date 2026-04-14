@@ -1,0 +1,633 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/* ===== GLOBAL BLACK THEME ===== */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #0f0f0f;   /* Deep Luxury Black */
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.page-wrapper {
+    background: #0f0f0f;
+}
+
+
+/* ================= HEADER ================= */
+.header {
+    width: 100%;
+    padding: 20px 80px;
+    background: linear-gradient(90deg, #0f0f0f, #1a1a1a, #0f0f0f);
+    position: relative;
+    z-index: 1000;
+    border-top: 3px solid #d4af37; /* Golden top line */
+}
+
+/* Subtle golden glow */
+.header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo-main {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #d4af37;
+}
+
+.logo-sub {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #aaa;
+}
+
+/* NAVIGATION */
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #e6e6e6;
+    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* Elegant golden hover underline */
+.nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #d4af37;
+    transition: 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #d4af37;
+}
+
+.nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Active Page */
+.nav ul li a.active {
+    color: #d4af37;
+}
+
+.nav ul li a.active::after {
+    width: 100%;
+}
+
+/* PHONE BUTTON */
+.phone-btn a {
+    padding: 12px 35px;
+    background: linear-gradient(135deg, #b8902c, #d4af37, #f5d76e);
+    color: #000;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.phone-btn a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(212,175,55,0.5);
+}
+
+/* MENU TOGGLE */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    color: #d4af37;
+    cursor: pointer;
+}
+
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #0b0b0b;
+    padding: 30px 25px;
+    transition: 0.4s ease;
+
+    display: flex;
+    flex-direction: column;   /* IMPORTANT */
+}
+
+/* Push navigation area to take remaining space */
+.mobile-nav {
+    list-style: none;
+    padding: 0;
+    margin: 40px 0;
+    flex: 1;   /* 👈 THIS is the real fix */
+}
+
+/* Push button to bottom */
+.mobile-call {
+    display: block;
+    text-align: center;
+    padding: 14px 25px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #b8902c, #d4af37, #f5d76e);
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ================= CONTACT HERO ================= */
+
+.contact-hero {
+    position: relative;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+        url("images/contact-hero.jpg") center/cover no-repeat;
+}
+
+.contact-hero-content {
+    max-width: 800px;
+}
+
+.contact-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    margin: 25px 0;
+}
+
+
+/* ================= CONTACT INFO ================= */
+
+.contact-info-section {
+    padding: 100px 8%;
+    background: #0f0f0f;
+}
+
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.contact-card {
+    background: linear-gradient(145deg,#111,#0f0f0f);
+    padding: 60px 35px;
+    border-radius: 25px;
+    border: 1px solid rgba(212,175,55,0.15);
+    transition: 0.4s ease;
+}
+
+.contact-card i {
+    font-size: 30px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #d4af37;
+}
+
+.contact-card p {
+    color: #cfcfcf;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.contact-card a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(212,175,55,0.25);
+}
+
+/* ================= CONTACT INTRO ================= */
+
+.contact-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 70px auto;
+}
+
+.contact-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.contact-intro p {
+    color: #cfcfcf;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.contact-section{
+padding:120px 8%;
+background:#0f0f0f;
+color:#fff;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:80px;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+/* LEFT */
+
+.contact-info h2{
+font-size:48px;
+font-family:'Playfair Display', serif;
+margin:20px 0;
+}
+
+.contact-info p{
+color:#bbb;
+line-height:1.8;
+}
+
+.section-tag{
+color:#d4af37;
+letter-spacing:3px;
+font-size:13px;
+}
+
+.gold-line{
+width:80px;
+height:3px;
+background:#d4af37;
+margin:20px 0;
+}
+
+
+/* FORM BOX */
+
+.contact-form-box{
+background:#1a1a1a;
+padding:50px;
+border-radius:20px;
+border:1px solid rgba(212,175,55,0.2);
+}
+
+
+/* FLOATING INPUT */
+
+.floating-group{
+position:relative;
+margin-bottom:25px;
+}
+
+.floating-group input,
+.floating-group select{
+width:100%;
+padding:14px;
+background:#111;
+border:1px solid rgba(212,175,55,0.2);
+color:#fff;
+border-radius:8px;
+outline:none;
+}
+
+.floating-group label{
+position:absolute;
+left:15px;
+top:50%;
+transform:translateY(-50%);
+color:#999;
+pointer-events:none;
+transition:0.3s;
+}
+
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label{
+top:-10px;
+font-size:12px;
+color:#d4af37;
+background:#1a1a1a;
+padding:0 6px;
+}
+
+
+/* BUTTON */
+
+.submit-btn{
+width:100%;
+padding:15px;
+border:none;
+border-radius:40px;
+background:linear-gradient(135deg,#b8902c,#d4af37,#f5d76e);
+color:#000;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.submit-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(212,175,55,0.4);
+}
+
+/* ================= SUCCESS MODAL ================= */
+
+.success-modal{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.85);
+
+display:none;
+
+align-items:center;
+justify-content:center;
+
+z-index:9999;
+
+}
+
+
+/* MODAL BOX */
+
+.success-content{
+
+background:#1a1a1a;
+
+padding:50px 60px;
+
+border-radius:20px;
+
+text-align:center;
+
+border:1px solid rgba(212,175,55,0.3);
+
+box-shadow:0 20px 60px rgba(0,0,0,0.8);
+
+animation:popup 0.4s ease;
+
+}
+
+
+/* ICON */
+
+.success-content i{
+
+font-size:60px;
+
+color:#d4af37;
+
+margin-bottom:20px;
+
+}
+
+
+/* TEXT */
+
+.success-content h3{
+
+font-size:26px;
+
+margin-bottom:10px;
+
+}
+
+.success-content p{
+
+color:#bbb;
+
+}
+
+
+/* POPUP ANIMATION */
+
+@keyframes popup{
+
+from{
+
+transform:scale(0.7);
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+/* ================= PREMIUM MAP SECTION ================= */
+/* ================= PREMIUM MAP SECTION ================= */
+
+.contact-map-section {
+    padding: 100px 8%;
+    background: #0b0b0b;
+    text-align: center;
+}
+
+.map-header {
+    margin-bottom: 50px;
+}
+
+.map-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 20px 0;
+    color:#ffffff; 
+}
+
+.map-container {
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(212,175,55,0.3);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+    transition: 0.4s ease;
+}
+
+.map-container:hover {
+    box-shadow: 0 30px 80px rgba(212,175,55,0.25);
+    transform: translateY(-5px);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #0b0b0b;
+    color: #d0d0d0;
+    padding: 80px 8% 30px;
+    font-size: 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+     align-items: flex-start;  
+}
+
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.footer-col p {
+    line-height: 1.7;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #d0d0d0;
+    transition: 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #d4af37;
+}
+
+/* Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.footer-bottom p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #d0d0d0;
+    display: inline-flex;
+      align-items: flex-start;  
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.footer-col a i {
+    color: #d4af37;
+    font-size: 16px;
+    transition: 0.3s ease;
+     margin-top: 4px;  /* Small adjustment */
+}
+
+.footer-col a:hover {
+    color: #d4af37;
+}
+
+.footer-col a:hover i {
+    transform: scale(1.1);
+}
+/* === Center Footer Text === */
+
+.footer-col {
+    text-align: center;
+}
+
+.footer-col p {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-col a {
+    justify-content: center;
+}
+
+
+/* ===== REDUCE GAP BETWEEN ALL CONTACT SECTIONS ===== */
+
+.contact-hero {
+    height: 85vh !important;   /* reduce hero height */
+}
+
+.contact-info-section {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+}
+
+.contact-map-section {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+}
+
+/* Reduce intro bottom spacing */
+.contact-intro {
+    margin-bottom: 40px !important;
+}
+
+/* Remove accidental spacing */
+section {
+    margin: 0 !important;
+}

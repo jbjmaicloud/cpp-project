@@ -1,0 +1,2022 @@
+/* =================index  HEADER RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 20px 40px;
+    }
+
+    .nav ul {
+        gap: 30px;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 992px) {
+
+    .menu-toggle {
+        display: block;
+        font-size: 28px;
+        color: #d4af37;
+        cursor: pointer;
+        z-index: 1100;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #111;
+        padding: 30px 0;
+        text-align: center;
+    }
+
+    .nav.active {
+        display: block;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .phone-btn {
+        display: none;
+    }
+}
+
+/* =================index HERO RESPONSIVE ================= */
+/* ================================= */
+/* ========= HERO RESPONSIVE ======= */
+/* ================================= */
+
+@media (max-width: 1200px) {
+    .hero-content h1 {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        height: 80vh;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 75vh;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-btn {
+        padding: 12px 30px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+}
+/* ================= index ABOUT RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .about {
+        padding: 70px 40px 40px;
+    }
+
+    .about-container {
+        gap: 50px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .about-container {
+        flex-direction: column;   /* Stack image & content */
+        text-align: center;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 60px 25px 30px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .about-content h2 {
+        font-size: 26px;
+    }
+}
+
+/* ================= index SERVICES RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .services {
+        padding: 40px 40px 60px;
+    }
+
+    .services-header h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards */
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .services-container {
+        grid-template-columns: 1fr; /* 1 card */
+    }
+
+    .services-header h2 {
+        font-size: 30px;
+    }
+
+    .service-overlay h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .services {
+        padding: 40px 20px 50px;
+    }
+
+    .service-overlay {
+        padding: 20px;
+    }
+}
+
+/* =================index  WHY CHOOSE US RESPONSIVE ================= */
+/* ================= WHY CHOOSE US RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .why-choose {
+        padding: 70px 40px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .why-wrapper {
+        grid-template-columns: 1fr;   /* stack left + right */
+        gap: 50px;
+        text-align: center;
+    }
+
+    .why-left h2 {
+        font-size: 34px;
+    }
+
+    .why-right {
+        grid-template-columns: repeat(2, 1fr); /* still 2 cards */
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .why-choose {
+        padding: 60px 25px;
+    }
+
+    .why-wrapper {
+        gap: 40px;
+    }
+
+    .why-right {
+        grid-template-columns: 1fr;   /* 1 card per row */
+    }
+
+    .why-card {
+        padding: 30px 20px;
+    }
+
+    .why-left h2 {
+        font-size: 28px;
+    }
+
+    .why-left p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .why-left h2 {
+        font-size: 24px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
+    }
+
+    .why-card p {
+        font-size: 13px;
+    }
+}
+/* ================= index TESTIMONIAL RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .testimonial-header h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .testimonial-card {
+        min-width: 280px;
+        max-width: 280px;
+        height: 280px;
+    }
+
+    .testimonial-track {
+        gap: 30px;
+        animation: scroll 40s linear infinite; /* slightly faster */
+    }
+}
+
+@media (max-width: 768px) {
+
+    .testimonial-section {
+        padding: 50px 0;
+    }
+
+    .testimonial-card {
+        min-width: 240px;
+        max-width: 240px;
+        height: auto;
+        padding: 25px;
+    }
+
+    .testimonial-card p {
+        font-size: 14px;
+    }
+
+    .testimonial-header h2 {
+        font-size: 28px;
+    }
+
+    .testimonial-track {
+        animation: scroll 35s linear infinite;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .testimonial-card {
+        min-width: 220px;
+        max-width: 220px;
+    }
+
+    .testimonial-track {
+        gap: 20px;
+        animation: scroll 30s linear infinite;
+    }
+}
+
+
+/* ================= index CONTACT RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .contact-section {
+        padding: 40px 40px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;   /* stack */
+        gap: 40px;
+        text-align: center;
+    }
+
+    .contact-info {
+        padding: 0 10px;
+    }
+
+    .contact-info h2 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .contact-info p {
+        font-size: 15px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 40px 25px;
+    }
+
+    .contact-info h2 {
+        font-size: 28px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 13px;
+        padding: 12px 15px;
+    }
+
+    .contact-form button {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .contact-info h2 {
+        font-size: 26px;
+    }
+
+    .contact-info p {
+        font-size: 14px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+/* =================index FOOTER RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .footer {
+        padding: 70px 40px 30px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);  /* 2 columns */
+        gap: 40px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;  /* Stack all */
+    }
+
+    .footer {
+        padding: 60px 25px 30px;
+    }
+
+    .footer-col h4 {
+        margin-bottom: 15px;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+
+    .footer-logo {
+        font-size: 22px;
+    }
+}
+
+
+
+/* =================about  HEADER RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 20px 40px;
+    }
+
+    .nav ul {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .header {
+        padding: 18px 25px;
+    }
+
+    .nav ul {
+        gap: 20px;
+    }
+
+    .nav ul li a {
+        font-size: 18px;
+    }
+
+    .phone-btn {
+        display: none; /* hide phone button on tablet/mobile */
+    }
+}
+
+@media (max-width: 768px) {
+
+    .nav {
+        display: none; /* if using toggle menu */
+    }
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo-main {
+        font-size: 20px;
+    }
+
+    .logo-sub {
+        font-size: 10px;
+    }
+}
+
+/* ================= ABOUT HERO RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+    .about-hero-overlay h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .about-hero {
+        height: 70vh;
+    }
+
+    .about-hero-overlay h1 {
+        font-size: 38px;
+    }
+
+    .about-hero-overlay p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        height: 60vh;
+    }
+
+    .about-hero-overlay h1 {
+        font-size: 30px;
+        padding: 0 20px;
+    }
+
+    .about-hero-overlay p {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-hero {
+        height: 55vh;
+    }
+
+    .about-hero-overlay h1 {
+        font-size: 24px;
+    }
+
+    .about-hero-overlay p {
+        font-size: 13px;
+    }
+}
+
+
+
+/* ================= MISSION & VISION MOBILE FIX ================= */
+
+@media (max-width: 768px) {
+
+    .mission-section,
+    .vision-section {
+        padding: 50px 25px;
+    }
+
+    .mv-row {
+        grid-template-columns: 1fr;   /* stack */
+        gap: 30px;
+        text-align: center;
+    }
+
+    /* Content first */
+    .mv-content {
+        order: 1;
+    }
+
+    /* Image second */
+    .mv-image {
+        order: 2;
+        height: 280px;   /* reduce height for mobile */
+    }
+
+    .mv-content h2 {
+        font-size: 28px;
+    }
+
+    .mv-content p {
+        font-size: 14px;
+    }
+
+}
+/* =================about PROCESS RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .about-process {
+        padding: 60px 40px;
+    }
+
+    .process-title {
+        font-size: 36px;
+        margin-bottom: 60px;
+    }
+
+    .process-container {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .process-container::before {
+        display: none;  /* remove connecting line */
+    }
+
+    .process-step {
+        flex: 0 0 45%;
+        padding: 50px 25px 35px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-process {
+        padding: 50px 25px;
+    }
+
+    .process-title {
+        font-size: 28px;
+    }
+
+    .process-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .process-step {
+        width: 100%;
+        max-width: 420px;
+        padding: 45px 20px 30px;
+    }
+}
+
+/* =================about  STATS RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .about-stats {
+        padding: 60px 40px;
+    }
+
+    .stats-header h2 {
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+    .stat-box {
+        padding: 40px 25px;
+    }
+
+    .stat-box h3 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-stats {
+        padding: 50px 25px;
+    }
+
+    .stats-header h2 {
+        font-size: 28px;
+    }
+
+    .stat-box h3 {
+        font-size: 32px;
+    }
+
+    .stat-box p {
+        font-size: 14px;
+    }
+}
+
+/* ================= about CTA RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .about-cta {
+        padding: 60px 40px;
+    }
+
+    .cta-content h2 {
+        font-size: 36px;
+    }
+
+    .cta-btn {
+        padding: 16px 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-cta {
+        padding: 50px 25px;
+    }
+
+    .cta-content h2 {
+        font-size: 26px;
+    }
+
+    .cta-content span {
+        font-size: 12px;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 320px;
+        padding: 15px;
+        font-size: 15px;
+    }
+}
+/* ================= ABOUT STORY RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .about-story {
+        padding: 60px 40px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;   /* stack image + text */
+        gap: 40px;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Move content to top */
+    .about-content {
+        order: 1;
+    }
+
+    /* Move image below title */
+    .about-image {
+        order: 2;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-content h2 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-image img {
+        max-width: 320px;
+        margin: auto;
+        display: block;
+    }
+
+}
+
+/* ================= about PHILOSOPHY RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .about-philosophy {
+        padding: 60px 40px;
+    }
+
+    .philosophy-container {
+        grid-template-columns: 1fr;   /* stack everything */
+        gap: 50px;
+        text-align: center;
+    }
+
+    .vertical-divider {
+        display: none;   /* remove gold line */
+    }
+
+    .philosophy-left h2 {
+        font-size: 36px;
+    }
+
+    .philosophy-left p {
+        font-size: 16px;
+    }
+
+    .philosophy-right {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+@media (max-width: 768px) {
+
+    .about-philosophy {
+        padding: 50px 25px;
+    }
+
+    .philosophy-left h2 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .philosophy-left p {
+        font-size: 14px;
+    }
+
+    .philosophy-right {
+        grid-template-columns: 1fr;   /* 🔥 ONE CARD PER ROW */
+        gap: 20px;
+    }
+
+    .philo-box {
+        padding: 35px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .philosophy-left h2 {
+        font-size: 24px;
+    }
+
+    .philo-box h4 {
+        font-size: 16px;
+    }
+
+    .philo-box i {
+        font-size: 26px;
+    }
+}
+/* ================= about FOOTER RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .footer {
+        padding: 70px 40px 30px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);  /* 2 columns */
+        gap: 40px;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 60px 25px 30px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;  /* single column */
+        gap: 35px;
+    }
+
+    .footer-logo {
+        font-size: 22px;
+    }
+
+    .footer-col h4 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .footer-col p {
+        font-size: 13px;
+    }
+
+    .footer-item {
+        justify-content: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        margin-top: 40px;
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .footer {
+        padding: 50px 20px 25px;
+    }
+
+    .footer-social a {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+/* FORCE FIX FOR WHY SECTION */
+@media (max-width: 768px) {
+
+    .why-wrapper {
+        display: block !important;
+    }
+
+    .why-right {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    .why-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-bottom: 25px;
+    }
+
+}
+
+/* Hide toggle on desktop */
+.menu-toggle {
+    display: none;
+}
+
+/* Show toggle on mobile */
+@media (max-width: 992px) {
+
+    .menu-toggle {
+        display: block !important;
+        font-size: 28px;
+        color: #d4af37;
+        cursor: pointer;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #111;
+        padding: 25px 0;
+    }
+
+    .nav.active {
+        display: block;
+    }
+
+}
+
+
+/* ================= service HEADER RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .header {
+        padding: 18px 40px;
+    }
+
+    .nav ul {
+        gap: 30px;
+    }
+
+    .nav ul li a {
+        font-size: 18px;
+    }
+
+    .phone-btn a {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 25px;
+    }
+
+    /* Hide nav for mobile (toggle will control it) */
+    .nav {
+        display: none;
+    }
+
+    .phone-btn {
+        display: none;
+    }
+
+}
+
+/* ================= SERVICES HERO RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .services-hero {
+        height: 70vh;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .services-hero-overlay h1 {
+        font-size: 42px;
+    }
+
+    .services-hero-overlay p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .services-hero {
+        height: 60vh;
+    }
+
+    .services-hero-overlay {
+        padding: 0 20px;
+    }
+
+    .services-hero-overlay h1 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .services-hero-overlay p {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .services-hero {
+        height: 55vh;
+    }
+
+    .services-hero-overlay h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* ================= service SERVICES RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+
+    .premium-services {
+        padding: 80px 40px;
+    }
+
+    .services-title {
+        font-size: 44px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .service-row {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        margin: 80px auto;
+        text-align: center;
+    }
+
+    /* Remove reverse order on tablet/mobile */
+    .service-row.reverse .service-image,
+    .service-row.reverse .service-info {
+        order: unset;
+    }
+
+    .service-info span {
+        font-size: 50px;
+    }
+
+    .service-info h2 {
+        font-size: 34px;
+    }
+
+    .service-info p {
+        font-size: 15px;
+    }
+
+    .premium-services {
+        padding: 80px 30px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .premium-services {
+        padding: 60px 20px;
+    }
+
+    .services-title {
+        font-size: 32px;
+    }
+
+    .services-subtitle {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .service-image img {
+        height: 260px;
+        object-fit: cover;
+    }
+
+    .service-info h2 {
+        font-size: 26px;
+    }
+
+    .service-info span {
+        font-size: 36px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .services-title {
+        font-size: 26px;
+    }
+
+    .service-info h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* ================= service SIGNATURE SERVICE RESPONSIVE ================= */
+/* ========================================= */
+/* ===== SIGNATURE SERVICE RESPONSIVE ====== */
+/* ========================================= */
+
+
+/* ---------- Large Tablet (≤1200px) ---------- */
+@media (max-width: 1200px) {
+
+    .signature-service {
+        padding: 80px 40px;
+    }
+
+    .signature-content h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* ---------- Tablet (≤992px) ---------- */
+@media (max-width: 992px) {
+
+    .signature-row {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+    }
+
+    /* Remove reverse order */
+    .pre-wedding .signature-image,
+    .pre-wedding .signature-content {
+        order: unset;
+    }
+
+    /* IMPORTANT: Remove fixed height */
+    .signature-image {
+        height: auto !important;
+    }
+
+    .signature-image img {
+        width: 100%;
+        height: auto !important;
+        object-fit: contain; /* show full image */
+    }
+
+    .signature-content {
+        padding: 40px;
+    }
+
+    .signature-content h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ---------- Mobile (≤768px) ---------- */
+@media (max-width: 768px) {
+
+    .signature-service {
+        padding: 60px 20px;
+    }
+
+    .signature-content {
+        padding: 30px;
+    }
+
+    .signature-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .signature-content h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .signature-content p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ---------- Small Mobile (≤480px) ---------- */
+@media (max-width: 480px) {
+
+    .signature-content h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* ================= service WHY CHOOSE PREMIUM RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+
+    .why-choose-premium {
+        padding: 70px 40px;
+    }
+
+    .choose-header h2 {
+        font-size: 44px;
+    }
+
+    .choose-grid-premium {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .choose-grid-premium {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .choose-card {
+        padding: 45px 30px;
+    }
+
+    .choose-header h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .why-choose-premium {
+        padding: 60px 20px;
+    }
+
+    .choose-grid-premium {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .choose-header h2 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .choose-card {
+        padding: 35px 25px;
+    }
+
+    .choose-card h3 {
+        font-size: 18px;
+    }
+
+    .choose-card p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .choose-header h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* =================service  FAQ RESPONSIVE FIX ================= */
+
+@media (max-width: 1200px) {
+
+    .faq-premium {
+        padding: 70px 40px;
+    }
+
+    .faq-header h2 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .faq-container {
+        max-width: 700px;
+    }
+
+    .faq-header h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .faq-premium {
+        padding: 60px 20px;
+    }
+
+    .faq-header h2 {
+        font-size: 28px;
+    }
+
+    .faq-question {
+        padding: 20px 20px;
+    }
+
+    .faq-question h4 {
+        font-size: 15px;
+    }
+
+    .faq-answer {
+        padding: 0 20px 20px;
+    }
+
+    .faq-answer p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .faq-header h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* ================= service CTA RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+
+    .about-cta {
+        padding: 70px 40px;
+    }
+
+    .cta-content h2 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .about-cta {
+        padding: 60px 30px;
+    }
+
+    .cta-content h2 {
+        font-size: 34px;
+    }
+
+    .cta-btn {
+        padding: 16px 40px;
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-cta {
+        padding: 60px 20px;
+    }
+
+    .cta-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .cta-content h2 {
+        font-size: 26px;
+        line-height: 1.4;
+    }
+
+    .cta-btn {
+        padding: 14px 32px;
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .cta-content h2 {
+        font-size: 22px;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+
+}
+
+/* ================= service FOOTER RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+
+    .footer {
+        padding: 70px 40px 30px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        text-align: left;
+    }
+
+    .footer-item {
+        justify-content: flex-start;
+    }
+
+    .footer-social {
+        justify-content: flex-start;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 60px 20px 30px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-item {
+        justify-content: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-col h4 {
+        margin-bottom: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .footer-logo {
+        font-size: 22px;
+    }
+
+    .footer-col p {
+        font-size: 13px;
+    }
+
+}
+
+/* ================================= */
+/* ===== CONTACT HEADER RESPONSIVE = */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .header {
+        padding: 18px 40px;
+    }
+
+    .nav ul {
+        gap: 30px;
+    }
+
+    .nav ul li a {
+        font-size: 18px;
+    }
+
+    .phone-btn a {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    /* Hide nav for mobile (toggle can control it) */
+    .nav {
+        display: none;
+    }
+
+    .phone-btn {
+        display: none;
+    }
+
+}
+
+/* ================================= */
+/* ===== CONTACT HERO RESPONSIVE ==== */
+/* ================================= */
+/* ================================= */
+/* ===== CONTACT HERO RESPONSIVE ==== */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .contact-hero {
+        height: 75vh;
+    }
+
+    .contact-hero-overlay h1 {
+        font-size: 46px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .contact-hero {
+        height: 70vh;
+    }
+
+    .contact-hero-overlay h1 {
+        font-size: 36px;
+    }
+
+    .contact-hero-overlay p {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        height: 60vh;
+    }
+
+    .contact-hero-overlay span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .contact-hero-overlay h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .contact-hero-overlay p {
+        font-size: 14px;
+        max-width: 90%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-hero {
+        height: 55vh;
+    }
+
+    .contact-hero-overlay h1 {
+        font-size: 22px;
+    }
+
+}
+/* ================================= */
+/* ===== CONTACT INFO RESPONSIVE ==== */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .contact-info-premium {
+        padding: 60px 40px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .info-card {
+        padding: 45px 30px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-info-premium {
+        padding: 70px 20px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .info-card {
+        padding: 35px 25px;
+    }
+
+    .info-card h3 {
+        font-size: 18px;
+    }
+
+    .info-card p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .info-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .info-icon i {
+        font-size: 22px;
+    }
+
+}
+
+/* ================================= */
+/* ===== CONTACT FORM RESPONSIVE ==== */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .contact-form-premium {
+        padding: 70px 40px;
+    }
+
+    .form-wrapper {
+         gap: 40px;
+    }
+
+    .left-content h2 {
+        font-size: 42px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .form-wrapper {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .form-left {
+        min-height: auto; 
+        padding: 50px 30px;
+    }
+
+    .left-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-form-premium {
+        padding: 70px 20px;
+    }
+
+    .form-left {
+        min-height: 320px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .left-content h2 {
+        font-size: 26px;
+    }
+
+    .left-content p {
+        font-size: 14px;
+    }
+
+    .premium-form {
+        padding: 30px;
+    }
+
+    .input-group input,
+    .input-group textarea {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .left-content h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* ================================= */
+/* ===== WHATSAPP BUTTON RESPONSIVE == */
+/* ================================= */
+
+@media (max-width: 768px) {
+
+    .premium-btn {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .premium-btn i {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .premium-btn {
+        width: 100%;
+    }
+
+
+}
+
+
+/* ================================= */
+/* ===== CONTACT MAP RESPONSIVE ==== */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .contact-map-premium {
+        padding: 70px 40px; 
+    }
+
+    .map-header h2 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .contact-map-premium {
+        padding: 80px 30px;
+    }
+
+    .map-header h2 {
+        font-size: 32px;
+    }
+
+    .map-header p {
+        font-size: 14px;
+    }
+
+    .map-wrapper iframe {
+        height: 320px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-map-premium {
+        padding: 50px 20px;
+    }
+
+    .map-header span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .map-header h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .map-wrapper {
+        border-radius: 20px;
+    }
+
+    .map-wrapper iframe {
+        height: 250px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .map-header h2 {
+        font-size: 22px;
+    }
+
+    .map-wrapper iframe {
+        height: 220px;
+    }
+
+}
+
+/* ================================= */
+/* ========= FOOTER RESPONSIVE ===== */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    .footer {
+        padding: 70px 40px 30px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        text-align: left;
+    }
+
+    .footer-item {
+        justify-content: flex-start;
+    }
+
+    .footer-social {
+        justify-content: flex-start;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 60px 20px 30px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-item {
+        justify-content: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-logo {
+        font-size: 22px;
+    }
+
+    .footer-col h4 {
+        margin-bottom: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .footer-col p {
+        font-size: 13px;
+    }
+
+}
+
+/* ================================= */
+/* ===== GLOBAL SECTION SPACING ==== */
+/* ================================= */
+
+@media (max-width: 992px) {
+
+    .nav {
+        display: none;   /* hide desktop nav */
+    }
+
+    .phone-btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;  /* show hamburger */
+        cursor: pointer;
+        font-size: 26px;
+        color: #d4af37;
+    }
+
+    .mobile-menu {
+        display: flex;   /* allow slide panel */
+    }
+
+}
+
+/* ================================= */
+/* ===== GLOBAL MOBILE SPACING FIX = */
+/* ================================= */
+
+@media (max-width: 768px) {
+
+    /* Apply to all sections EXCEPT hero */
+    section:not(.hero):not(.services-hero):not(.about-hero):not(.contact-hero) {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+
+    .contact-form-premium,
+    .contact-map-premium,
+    .about-philosophy,
+    .mission-section,
+    .vision-section,
+    .premium-services,
+    .signature-service,
+    .why-choose-premium,
+    .faq-premium,
+    .about-process,
+    .about-stats,
+    .about-cta {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+}

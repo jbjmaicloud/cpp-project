@@ -1,0 +1,664 @@
+/* =================Header responsive=================== */
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .nav {
+        display: none; /* Hide desktop nav */
+    }
+
+    .phone-btn {
+        display: none; /* Hide phone button */
+    }
+
+    .menu-toggle {
+        display: block; /* Show toggle on mobile */
+    }
+
+    .header {
+        padding: 20px 30px;
+    }
+}
+
+/* ================= MOBILE SLIDE MENU ================= */
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #111;
+    padding: 30px;
+    transition: 0.4s ease;
+    z-index: 2000;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.5);
+}
+
+.mobile-menu.active {
+    right: 0;
+}
+
+.mobile-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #d4af37;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.close-btn {
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.mobile-nav {
+    list-style: none;
+    padding: 0;
+}
+
+.mobile-nav li {
+    margin-bottom: 20px;
+}
+
+.mobile-nav li a {
+    text-decoration: none;
+    color: #e6e6e6;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.mobile-nav li a:hover {
+    color: #d4af37;
+}
+
+.mobile-call {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #b8902c, #d4af37);
+    color: #000;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* ================= TABLET ================= */
+
+@media (max-width:1024px){
+
+.header{
+    padding:20px 40px;
+}
+
+.nav ul{
+    gap:25px;
+}
+
+/* Hero */
+
+.about-hero h1{
+    font-size:48px;
+}
+
+/* About grid */
+
+.about-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+/* Story section */
+
+.story-container{
+    flex-direction:column;
+    text-align:center;
+}
+
+.story-image{
+    text-align:center;
+}
+
+/* Mission Vision */
+
+.mv-row{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.drive-row{
+    flex-direction:column;
+    text-align:center;
+}
+
+/* Process */
+
+.process-container{
+    flex-direction:column;
+    gap:30px;
+}
+
+.process-container::before{
+    display:none;
+}
+
+/* CTA */
+
+.combined-cta h2{
+    font-size:40px;
+}
+
+.cta-buttons{
+    flex-direction:column;
+    gap:15px;
+}
+}
+/* ================= MOBILE ================= */
+/* ================= MOBILE STORY + MISSION FIX ================= */
+
+@media (max-width:768px){
+
+/* ABOUT STORY (Photography) */
+
+.about-container{
+    grid-template-columns:1fr;
+}
+
+.about-image{
+    order:1;
+}
+
+.about-content{
+    order:2;
+    text-align:center;
+}
+
+
+/* CAR STORY */
+
+.story-container{
+    flex-direction:column;
+}
+
+.story-image{
+    order:1;
+    text-align:center;
+}
+
+.story-content{
+    order:2;
+    text-align:center;
+}
+
+
+/* PHOTOGRAPHY MISSION */
+
+.mv-row{
+    grid-template-columns:1fr;
+}
+
+.mv-image{
+    order:1;
+}
+
+.mv-content{
+    order:2;
+    text-align:center;
+}
+
+
+/* CAR MISSION */
+
+.drive-row{
+    flex-direction:column;
+}
+
+.drive-image{
+    order:1;
+}
+
+.drive-content{
+    order:2;
+    text-align:center;
+}
+
+
+/* PHOTOGRAPHY VISION */
+
+.vision-section .mv-image{
+    order:1;
+}
+
+.vision-section .mv-content{
+    order:2;
+}
+
+
+/* CAR VISION */
+
+.drive-section .drive-image{
+    order:1;
+}
+
+.drive-section .drive-content{
+    order:2;
+}
+
+}
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:480px){
+
+.logo-main{
+    font-size:20px;
+}
+
+.logo-sub{
+    font-size:9px;
+}
+
+/* Hero */
+
+.about-hero h1{
+    font-size:28px;
+}
+
+.about-hero p{
+    font-size:14px;
+}
+
+/* Section titles */
+
+.about-content h2,
+.story-content h2,
+.drive-content h2,
+.mv-content h2{
+    font-size:26px;
+}
+
+/* Process cards */
+
+.process-step{
+    padding:40px 20px;
+}
+
+/* Footer */
+
+.footer-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+}
+/* ====================== TABLET ====================== */
+
+@media (max-width:1024px){
+
+/* Header */
+.header{
+    padding:20px 40px;
+}
+
+/* Photography services grid */
+.services-container{
+    grid-template-columns:1fr;
+}
+
+/* Photography rows */
+
+.service-row{
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+/* Force IMAGE then INFO */
+
+.service-row .service-image{
+    order:1 !important;
+}
+
+.service-row .service-info{
+    order:2 !important;
+}
+
+/* Disable reverse layout */
+
+.service-row.reverse .service-image{
+    order:1 !important;
+}
+
+.service-row.reverse .service-info{
+    order:2 !important;
+}
+
+/* Car services */
+
+.car-service-row{
+    flex-direction:column;
+    gap:40px;
+}
+
+.car-service-row.reverse{
+    flex-direction:column;
+}
+
+/* Force image first */
+
+.car-service-image{
+    order:1;
+}
+
+.car-service-content{
+    order:2;
+}
+
+/* Why choose sections */
+
+.choose-grid-premium{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.drive-why-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* ====================== MOBILE ====================== */
+
+@media (max-width:768px){
+
+/* Navigation */
+
+.nav{
+    display:none;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+/* Hero */
+
+.services-hero{
+    height:75vh;
+}
+
+.services-hero h1{
+    font-size:40px;
+}
+
+.services-hero p{
+    font-size:16px;
+}
+
+/* Section padding */
+
+section{
+    padding:40px 20px !important;
+}
+
+/* Photography services */
+
+.services-grid{
+    padding:40px 20px !important;
+}
+
+.services-container{
+    grid-template-columns:1fr;
+}
+
+/* Images */
+
+.service-image img{
+    width:100%;
+    height:auto;
+}
+
+/* Car services */
+
+.car-service-row{
+    gap:30px;
+}
+
+.car-service-image img{
+    height:260px;
+}
+
+/* Why choose photography */
+
+.choose-grid-premium{
+    grid-template-columns:1fr;
+}
+
+/* Why choose drive */
+
+.drive-why-grid{
+    grid-template-columns:1fr;
+}
+
+/* Cards spacing */
+
+.choose-card,
+.drive-why-card{
+    padding:40px 25px;
+}
+
+}
+
+
+/* ====================== SMALL MOBILE ====================== */
+
+@media (max-width:480px){
+
+/* Hero text */
+
+.services-hero h1{
+    font-size:32px;
+}
+
+.services-hero p{
+    font-size:14px;
+}
+
+/* Section titles */
+
+.services-header h2,
+.drive-why-header h2,
+.choose-header h2{
+    font-size:30px;
+}
+
+/* Photography titles */
+
+.service-info h2{
+    font-size:26px;
+}
+
+/* Car services titles */
+
+.car-service-content h3{
+    font-size:24px;
+}
+
+/* CTA */
+
+.cta-section h2{
+    font-size:30px;
+}
+
+.cta-section p{
+    font-size:15px;
+}
+
+}
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px){
+
+/* Header padding */
+
+.header{
+padding:20px 40px;
+}
+
+/* Contact hero text */
+
+.contact-hero h1{
+font-size:48px;
+}
+
+/* Contact container stack */
+
+.contact-container{
+grid-template-columns:1fr;
+gap:50px;
+}
+
+/* Contact info grid */
+
+.contact-info-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+/* Map height */
+
+.map-container iframe{
+height:400px;
+}
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+/* Navigation */
+
+.nav{
+display:none;
+}
+
+.menu-toggle{
+display:block;
+}
+
+/* Hero */
+
+.contact-hero{
+height:70vh;
+padding:0 20px;
+}
+
+.contact-hero h1{
+font-size:38px;
+}
+
+/* Intro */
+
+.contact-intro h2{
+font-size:32px;
+}
+
+.contact-intro p{
+font-size:16px;
+}
+
+/* Contact cards */
+
+.contact-info-grid{
+grid-template-columns:1fr;
+gap:30px;
+}
+
+.contact-card{
+padding:40px 25px;
+}
+
+/* Contact form */
+
+.contact-form-box{
+padding:35px 25px;
+}
+
+/* Contact section spacing */
+
+.contact-section{
+padding:60px 20px;
+}
+
+/* Map */
+
+.contact-map-section{
+padding:60px 20px;
+}
+
+.map-container iframe{
+height:350px;
+}
+
+/* Footer */
+
+.footer{
+padding:60px 20px 30px;
+}
+
+.footer-container{
+grid-template-columns:1fr;
+gap:40px;
+}
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:480px){
+
+/* Hero */
+
+.contact-hero h1{
+font-size:30px;
+}
+
+/* Section titles */
+
+.contact-info h2,
+.contact-intro h2,
+.map-header h2{
+font-size:26px;
+}
+
+/* Form inputs */
+
+.floating-group input,
+.floating-group select{
+padding:12px;
+}
+
+/* Button */
+
+.submit-btn{
+padding:14px;
+font-size:14px;
+}
+
+/* Success modal */
+
+.success-content{
+padding:35px 25px;
+}
+
+.success-content i{
+font-size:45px;
+}
+
+.success-content h3{
+font-size:20px;
+}
+
+}
